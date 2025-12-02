@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">MUSKAN</div>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero">
+      <div class="container hero">
+        <div>
+          <h1>Frontend developer building fast, accessible, beautiful interfaces</h1>
+          <p class="lead">I ship responsive experiences with clean CSS, semantic HTML, and attention to
+            micro‑interactions and performance.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn" href="#contact">Contact me</a>
+          </div>
+        </div>
+        
+        <div class="hero-image">
+          <img src="images/img2.png" alt="Portfolio showcase image">
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-cards">
+          <div class="card">
+            <p>Hi I’m Muskana I am Frontend developer based in Hyderabad, Sindh. I design and build interfaces that
+              are simple, fast, and inclusive.</p>
+          </div>
+          <div class="card">
+            <p class="muted">I focus on maintainable CSS architecture, accessibility, and performance budgets. I enjoy
+              crafting small details that make products feel alive.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-wrap">
+          <div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-head">
+                  <span class="skill-title">HTML5</span>
+                  <span class="badge">Advanced</span>
+                </div>
+                <p class="muted">Semantic structure, accessibility, SEO foundations.</p>
+                <div class="meter html"><span></span></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-head">
+                  <span class="skill-title">CSS3</span>
+                  <span class="badge">Advanced</span>
+                </div>
+                <p class="muted">Grid, Flexbox, responsive systems, transitions.</p>
+                <div class="meter css"><span></span></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-head">
+                  <span class="skill-title">JavaScript</span>
+                  <span class="badge">Intermediate</span>
+                </div>
+                <p class="muted">Interactivity, DOM APIs, ES6 patterns.</p>
+                <div class="meter js"><span></span></div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-head">
+                  <span class="skill-title">Tools</span>
+                  <span class="badge">Proficient</span>
+                </div>
+                <p class="muted">Git, VS Code, DevTools, basic CI.</p>
+                <div class="meter tools"><span></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-side">
+            <p class="muted" style="margin-bottom:10px;">Comfortable with</p>
+            <div class="chips">
+              <span class="chip">Accessibility</span>
+              <span class="chip">Design systems</span>
+              <span class="chip">Performance</span>
+              <span class="chip">Animations</span>
+              <span class="chip">SEO</span>
+              <span class="chip">Testing basics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+          <article class="card project">
+            <h3>Landing Page</h3>
+            <p>A clean landing page with grid layout and subtle micro‑interactions.</p>
+            <div class="links">
+              <a class="btn primary" href="https://muskan960.github.io/Syntecxhub-Landing-page/" target="_blank"
+                rel="noopener">GitHub Repo</a>
+
+            </div>
+          </article>
+          <article class="card project">
+            <h3>Image Gallery App</h3>
+            <p>A responsive image gallery with Grid Layout, Hover Effects, Image Captions, Custom Image Filters</p>
+            <div class="links">
+              <a class="btn primary" href="https://muskan960.github.io/SyntecxHub-image-gallery/" target="_blank"
+                rel="noopener">GitHub Repo</a>
+            </div>
+          </article>
+          <article class="card project">
+            <h3>Portfolio Template</h3>
+            <p>Responsive portfolio focusing on performance and accessibility using semantic HTML and optimized CSS.</p>
+            <div class="links">
+              <a class="btn primary" href="https://example.com/link1" target="_blank" rel="noopener">GitHb Repo</a>
+
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <div class="contact">
+          <div class="card info">
+            <p>Have a project in mind? I’d love to hear from you. Send me a message and let’s build something great.</p>
+            <p style="margin-top:10px;">Email: <a href="mailto:memonmuskan@gmail.com">memonmuskan@gmail.com</a></p>
+
+          </div>
+          <div class="card">
+            <p style="color:var(--muted);">This is a CSS‑only demo. Replace links above with your real details. You can
+              also add a simple form (action to an email service) if you decide to use a backend later.</p>
+            <div class="hero-cta" style="margin-top:12px;">
+              <a class="btn primary" href="#projects">See work</a>
+              <a class="btn" href="#about">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2025 Your Name. Built with semantic HTML and modern CSS.</div>
+  </footer>
+
+  <script>
+    
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('show');
+    });
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('show');
+      });
+    });
+  </script>
+</body>
+
+</html>
